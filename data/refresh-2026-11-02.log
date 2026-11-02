@@ -1,0 +1,148 @@
+=== killerloanapps refresh 2026-11-02 · 2026-11-02T01:03:01Z ===
+--- harvest in ---
+search 'loan': 25
+search 'personal loan': 27
+search 'instant loan': 30
+search 'cash loan': 30
+search 'online loan': 25
+search 'fast loan': 30
+search 'salary loan': 23
+search 'borrow money': 30
+search 'paisa loan': 29
+search 'udhaar': 27
+search 'rupee loan': 29
+search 'lending app': 30
+search 'पैसा लोन': 50
+search 'तत्काल लोन': 50
+unique candidates: 123
+1/123 kept=1 skipped=0
+11/123 kept=11 skipped=0
+21/123 kept=21 skipped=0
+31/123 kept=31 skipped=0
+41/123 kept=41 skipped=0
+51/123 kept=51 skipped=0
+61/123 kept=61 skipped=0
+71/123 kept=71 skipped=0
+81/123 kept=81 skipped=0
+91/123 kept=90 skipped=1
+101/123 kept=100 skipped=1
+111/123 kept=110 skipped=1
+121/123 kept=120 skipped=1
+seed: verifying 290 known IN corpus ids
+  seed 1/290 verified=1 absent=0
+  seed 26/290 verified=24 absent=2
+  seed 51/290 verified=49 absent=2
+  seed 76/290 verified=73 absent=3
+  seed 101/290 verified=98 absent=3
+  seed 126/290 verified=123 absent=3
+  seed 151/290 verified=147 absent=4
+  seed 176/290 verified=171 absent=5
+  seed 201/290 verified=195 absent=6
+  seed 226/290 verified=220 absent=6
+  seed 251/290 verified=245 absent=6
+  seed 276/290 verified=270 absent=6
+seed DONE verified=284 absent=6
+DONE kept=290 skipped=1 perms=6145 -> /home/workspace/Projects/killerloanapps/data/harvests/IN_2026-11-02.db
+--- harvest lk ---
+search 'loan': 30
+search 'personal loan': 11
+search 'instant loan': 29
+search 'cash loan': 29
+search 'online loan': 21
+search 'fast loan': 26
+search 'salary loan': 30
+search 'borrow money': 29
+search 'lending app': 30
+search 'urgent cash': 29
+search 'ණය': 30
+search 'මුදල් ණය': 50
+search 'கடன்': 50
+search 'கடன் அப்ளிகேஷன்': 50
+unique candidates: 174
+1/174 kept=1 skipped=0
+11/174 kept=11 skipped=0
+21/174 kept=21 skipped=0
+31/174 kept=30 skipped=1
+41/174 kept=40 skipped=1
+51/174 kept=50 skipped=1
+61/174 kept=60 skipped=1
+  429 on /api/apps/com.kakoplay.loancalculator — sleeping 20s
+  429 on /api/apps/com.kakoplay.loancalculator — sleeping 40s
+  429 on /api/apps/com.kakoplay.loancalculator — sleeping 60s
+  429 on /api/apps/com.kakoplay.loancalculator — sleeping 80s
+  429 on /api/apps/com.craft.mySalary — sleeping 20s
+  429 on /api/apps/com.craft.mySalary — sleeping 40s
+71/174 kept=68 skipped=3
+81/174 kept=76 skipped=5
+91/174 kept=84 skipped=7
+101/174 kept=92 skipped=9
+111/174 kept=102 skipped=9
+121/174 kept=111 skipped=10
+131/174 kept=121 skipped=10
+141/174 kept=131 skipped=10
+151/174 kept=140 skipped=11
+161/174 kept=149 skipped=12
+171/174 kept=159 skipped=12
+seed: verifying 280 known LK corpus ids
+  seed 1/280 verified=1 absent=0
+  seed 26/280 verified=24 absent=2
+  seed 51/280 verified=49 absent=2
+  seed 76/280 verified=74 absent=2
+  seed 101/280 verified=99 absent=2
+  seed 126/280 verified=124 absent=2
+  seed 151/280 verified=149 absent=2
+  seed 176/280 verified=174 absent=2
+  seed 201/280 verified=199 absent=2
+  seed 226/280 verified=224 absent=2
+  seed 251/280 verified=247 absent=4
+  seed 276/280 verified=271 absent=5
+seed DONE verified=275 absent=5
+DONE kept=296 skipped=12 perms=4689 -> /home/workspace/Projects/killerloanapps/data/harvests/LK_2026-11-02.db
+--- warehouse ---
+carried 1724 rows -> availability
+carried 1061 rows -> deleted_log
+prior apps.json: 1412 rows
+IN {'apps': 296, 'permissions': 3967, 'deleted': 0, 'snapshots': 3, 'gone_from_store': 6, 'corpus': 'India harvest 2026-09-21 via GPlayAPI v2 (killerloanapps playbook run)', 'country': 'in', 'status': 'live', 'harvested_on': '2026-11-02', 'source': '/home/workspace/Projects/killerloanapps/data/harvests/IN_2026-11-02.db'}
+LK {'apps': 302, 'permissions': 2876, 'deleted': 0, 'snapshots': 3, 'gone_from_store': 5, 'corpus': 'Sri Lanka harvest 2026-09-20 via GPlayAPI v2', 'country': 'lk', 'status': 'live', 'harvested_on': '2026-11-02', 'source': '/home/workspace/Projects/killerloanapps/data/harvests/LK_2026-11-02.db'}
+IN_2020_2022 {'apps': 725, 'permissions': 10772, 'deleted': 339, 'snapshots': 1, 'gone_from_store': 0, 'corpus': 'India corpus Dec 2020 - Feb 2022 (dbhub copy, byte-exact)', 'country': 'in', 'status': 'historical', 'harvested_on': '2022-02-27', 'source': '/home/workspace/Datasets/loanapps-in/loanapps_dbhub_20220227.db'}
+NG_2022 {'apps': 117, 'permissions': 2100, 'deleted': 0, 'snapshots': 1, 'gone_from_store': 0, 'corpus': 'Nigeria corpus Mar 2022 (DStudio x CC shared drive)', 'country': 'ng', 'status': 'historical', 'harvested_on': '2022-03-04', 'source': '/home/workspace/Datasets/loanappsdata_NG.db'}
+warehouse: /home/workspace/Projects/killerloanapps/data/killerloanapps.duckdb | apps.json: 1440
+--- availability recheck ---
+100/2504 {'live': 98, 'deleted': 2, 'error': 0}
+200/2504 {'live': 197, 'deleted': 3, 'error': 0}
+300/2504 {'live': 290, 'deleted': 10, 'error': 0}
+400/2504 {'live': 387, 'deleted': 13, 'error': 0}
+500/2504 {'live': 487, 'deleted': 13, 'error': 0}
+600/2504 {'live': 584, 'deleted': 16, 'error': 0}
+700/2504 {'live': 601, 'deleted': 99, 'error': 0}
+800/2504 {'live': 616, 'deleted': 184, 'error': 0}
+900/2504 {'live': 633, 'deleted': 267, 'error': 0}
+1000/2504 {'live': 640, 'deleted': 360, 'error': 0}
+1100/2504 {'live': 646, 'deleted': 454, 'error': 0}
+1200/2504 {'live': 649, 'deleted': 551, 'error': 0}
+1300/2504 {'live': 656, 'deleted': 644, 'error': 0}
+1400/2504 {'live': 657, 'deleted': 743, 'error': 0}
+1500/2504 {'live': 657, 'deleted': 843, 'error': 0}
+1600/2504 {'live': 657, 'deleted': 943, 'error': 0}
+1700/2504 {'live': 657, 'deleted': 1043, 'error': 0}
+1800/2504 {'live': 657, 'deleted': 1143, 'error': 0}
+1900/2504 {'live': 657, 'deleted': 1243, 'error': 0}
+2000/2504 {'live': 657, 'deleted': 1343, 'error': 0}
+2100/2504 {'live': 657, 'deleted': 1443, 'error': 0}
+2200/2504 {'live': 657, 'deleted': 1543, 'error': 0}
+2300/2504 {'live': 660, 'deleted': 1640, 'error': 0}
+2400/2504 {'live': 678, 'deleted': 1722, 'error': 0}
+2500/2504 {'live': 689, 'deleted': 1811, 'error': 0}
+DONE checked=2504 seeded=3 {'live': 689, 'deleted': 1815, 'error': 0}
+deleted_log IN: 6 | availability {'deleted': 6, 'live': 290}
+deleted_log LK: 5 | availability {'live': 297, 'deleted': 5}
+deleted_log IN_2020_2022: 965 | availability {'deleted': 965, 'live': 72}
+deleted_log NG_2022: 88 | availability {'live': 29, 'deleted': 88}
+--- score ---
+scored 1440 rows | [('low', 617), ('elevated', 544), ('high', 274), ('severe', 5)]
+wrote data/scores.json
+--- site ---
+site: index + 2 live + 2 historical corpus pages + 1440 app pages + deletions + methodology | /home/workspace/Projects/killerloanapps/site
+pruned data/harvests/IN_2026-10-05.db
+pruned data/harvests/LK_2026-09-28.db
+--- publish ---

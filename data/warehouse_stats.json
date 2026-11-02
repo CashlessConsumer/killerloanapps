@@ -1,27 +1,27 @@
 {
  "IN": {
-  "apps": 290,
-  "permissions": 3944,
+  "apps": 296,
+  "permissions": 3967,
   "deleted": 0,
-  "snapshots": 4,
-  "gone_from_store": 27,
+  "snapshots": 3,
+  "gone_from_store": 6,
   "corpus": "India harvest 2026-09-21 via GPlayAPI v2 (killerloanapps playbook run)",
   "country": "in",
   "status": "live",
-  "harvested_on": "2026-10-26",
-  "source": "/home/workspace/Projects/killerloanapps/data/harvests/IN_2026-10-26.db"
+  "harvested_on": "2026-11-02",
+  "source": "/home/workspace/Projects/killerloanapps/data/harvests/IN_2026-11-02.db"
  },
  "LK": {
-  "apps": 280,
-  "permissions": 2747,
+  "apps": 302,
+  "permissions": 2876,
   "deleted": 0,
   "snapshots": 3,
-  "gone_from_store": 3,
+  "gone_from_store": 5,
   "corpus": "Sri Lanka harvest 2026-09-20 via GPlayAPI v2",
   "country": "lk",
   "status": "live",
-  "harvested_on": "2026-10-26",
-  "source": "/home/workspace/Projects/killerloanapps/data/harvests/LK_2026-10-26.db"
+  "harvested_on": "2026-11-02",
+  "source": "/home/workspace/Projects/killerloanapps/data/harvests/LK_2026-11-02.db"
  },
  "IN_2020_2022": {
   "apps": 725,
