@@ -77,3 +77,12 @@ step() { # step <name> <cmd...> — runs, and on failure writes an explicit mark
   fi
   echo "=== done ==="
 } 2>&1 | tee -a "$LOG"
+# tee appends the final marker lines after the commit above; sweep them into a
+# follow-up commit so the next run's clean-tree guard never trips (issue since
+# 2026-11-02: 533a6df, 6ec7d73).
+if ! git diff --quiet; then
+  git add "$LOG"
+  git -c user.name="CashlessConsumer" -c user.email="cashlessconsumerin@gmail.com" \
+    commit -q -m "log: trailing lines from $LABEL run written post-commit"
+  git push -q origin main
+fi
