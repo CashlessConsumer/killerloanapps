@@ -150,3 +150,5 @@ scored 1511 rows | [('low', 676), ('elevated', 556), ('high', 274), ('severe', 5
 wrote data/scores.json
 site: index + 2 live + 2 historical corpus pages + 1511 app pages + deletions + methodology | /home/workspace/Projects/killerloanapps/site
 --- publish ---
+pushed 162160e
+=== STEPDONE ===
