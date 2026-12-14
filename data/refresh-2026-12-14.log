@@ -1,0 +1,8 @@
+=== killerloanapps refresh 2026-12-14 · 2026-12-14T01:03:01Z ===
+--- harvest in ---
+Traceback (most recent call last):
+  File "/home/workspace/Projects/killerloanapps/scripts/harvest.py", line 9, in <module>
+    import argparse, json, os, sqlite3, time, urllib.parse, requests
+ModuleNotFoundError: No module named 'requests'
+=== FAILED at step: harvest in ===
+=== FAILED at step: harvest in ===

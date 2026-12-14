@@ -13,6 +13,22 @@ LABEL="${1:-$(date +%F)}"
 LIVE_CC="${LIVE_CC-in lk}"
 SKIP_HARVEST="${SKIP_HARVEST:-0}"
 LOG="data/refresh-${LABEL}.log"
+
+# PYTHON defaults to python3, but PATH's python3 can be a brew build without
+# requests/duckdb (2026-12-14 run died on ModuleNotFoundError: requests).
+# Probe candidates and use the first that can import every pipeline dep.
+if [ -z "${PYTHON:-}" ]; then
+  for cand in python3 /usr/local/bin/python3 /usr/bin/python3; do
+    if command -v "$cand" >/dev/null 2>&1 && "$cand" -c 'import requests, duckdb, yaml' >/dev/null 2>&1; then
+      PYTHON="$cand"; break
+    fi
+  done
+  if [ -z "${PYTHON:-}" ]; then
+    echo "=== FAILED: no python3 with requests+duckdb+yaml on PATH ==="
+    exit 1
+  fi
+fi
+echo "python: $PYTHON ($("$PYTHON" -c 'import sys; print(sys.version.split()[0])'))"
 LOCK="data/.refresh.lock"
 mkdir -p data
 
@@ -45,13 +61,13 @@ step() { # step <name> <cmd...> — runs, and on failure writes an explicit mark
     for cc in $LIVE_CC; do
       # seeded harvest + staging host: corpus verification needs ~2 req/app, past prod limits
       step "harvest $cc" env GPLAY_BASE="${GPLAY_BASE:-https://gplayapidev.fly.dev}" \
-        python3 scripts/harvest.py --country "$cc" --label "$LABEL" --seed
+        "$PYTHON" scripts/harvest.py --country "$cc" --label "$LABEL" --seed
     done
   fi
-  step "warehouse" python3 scripts/build_warehouse.py
-  step "availability recheck" python3 scripts/check_deletions.py
-  step "score" python3 scripts/score.py
-  step "site" python3 scripts/build_site.py
+  step "warehouse" "$PYTHON" scripts/build_warehouse.py
+  step "availability recheck" "$PYTHON" scripts/check_deletions.py
+  step "score" "$PYTHON" scripts/score.py
+  step "site" "$PYTHON" scripts/build_site.py
   for cc in $LIVE_CC; do
     prefix="$(printf '%s' "$cc" | tr '[:lower:]' '[:upper:]')"
     mapfile -t snapshots < <(printf '%s\n' data/harvests/${prefix}_20??-??-??.db | sort -r)
