@@ -160,7 +160,7 @@ def page(title, body, rel=""):
 <footer>CashlessConsumer · data: Play Store metadata + permissions, own harvests · scoring: rubric {esc(RUBRIC['version'])} (experimental) · <a href="{rel}methodology.html">what this score is not</a></footer>
 <p style="font-size:12px;color:var(--mut);margin-top:8px;">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
-<script data-goatcounter="https://ocitwo.hen-economy.ts.net/killerloanapps/count" async src="https://ocitwo.hen-economy.ts.net/killerloanapps/count.js"></script>
+<script data-goatcounter="https://stats.cashlessconsumer.in/killerloanapps/count" async src="https://stats.cashlessconsumer.in/killerloanapps/count.js"></script>
 </body></html>"""
 
 def disc(rel=""):
